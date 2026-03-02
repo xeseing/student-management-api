@@ -32,7 +32,7 @@ A RESTful API built using Flask and SQLAlchemy to perform CRUD operations on stu
 ## ▶ How to Run Locally
 
 ```bash
-git clone https://github.com/yourusername/student-management-api.git
+git clone https://github.com/xeseing/student-management-api.git
 cd student-management-api
 python -m venv venv
 venv\Scripts\activate
