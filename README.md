@@ -18,6 +18,7 @@ A RESTful API built using Flask and SQLAlchemy to perform CRUD operations on stu
 - Flask-SQLAlchemy
 - SQLite
 - Git
+- Postman
 
 ## 📌 API Endpoints
 
